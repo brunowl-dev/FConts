@@ -1,0 +1,25 @@
+# Diário de estudo: pessoal, fica só na máquina
+DIARIO.md
+CLAUDE.md
+
+# Java / Maven
+target/
+*.class
+*.jar
+*.log
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Segredos e configuração local (senha do Postgres etc.)
+.env
+application-local.properties
