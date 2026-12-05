@@ -4,10 +4,10 @@ Legenda: `[x]` pronto · `[~]` em andamento · `[ ]` pendente.
 Uma task só vira `[x]` depois do commit e de o Bruno explicar com as palavras dele o que foi feito.
 
 ## Fase 0 — Ambiente e repositório (S0, 05–06/12)
-- [ ] 0.1 Instalar JDK, IDE, PostgreSQL e DBeaver
-- [ ] 0.2 `git init`, primeiro commit e repositório público no GitHub
-- [~] 0.3 README, CLAUDE.md, tasklist.md, `.gitignore`, `docs/decisoes.md`
-- [ ] 0.4 DIARIO.md local (fora do Git) com a primeira entrada
+- [~] 0.1 Instalar JDK, IDE, PostgreSQL e DBeaver
+- [x] 0.2 `git init`, primeiro commit e repositório público no GitHub
+- [x] 0.3 README, CLAUDE.md, tasklist.md, `.gitignore`, `docs/decisoes.md`
+- [x] 0.4 DIARIO.md local (fora do Git) com a primeira entrada
 
 ## Fase 1 — Memória, Git e especificação (S1, 07–13/12)
 - [ ] 1.1 Stack, heap, valor vs referência no Python Tutor (desenhos no papel)
