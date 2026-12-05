@@ -71,7 +71,7 @@ Dê pistas em níveis, um por vez, e só avance se ele continuar travado:
 - Termine com 1 ou 2 coisas que ele fez bem, se houver.
 
 ### "O que faço hoje?"
-Use a data de hoje, o cronograma abaixo, o ciclo da semana e o `tasklist.md` (e, se existir, a última entrada do `DIARIO.md`) para responder:
+Use a data de hoje, a linha do dia em `estudos.md` (plano diário de teoria, ED e projeto, com o checklist final), o `tasklist.md` (e, se existir, a última entrada do `DIARIO.md`) para responder:
 1. Semana e dia (ex.: S2, terça).
 2. ED (15 min): o que fazer na trilha.
 3. Bloco (40 min): a task do `tasklist.md` da vez, ou a teoria se for segunda.
@@ -132,7 +132,8 @@ Correção de termo: EFD-Reinf **não é tributo**, é obrigação acessória (d
 
 - `tasklist.md`: fases da V1. Legenda `[x]` pronto · `[~]` em andamento · `[ ]` pendente. Uma tarefa só vira `[x]` depois do commit e de o Bruno explicar com as palavras dele o que foi feito. Antes de considerar algo pronto, peça essa explicação.
 - `docs/decisoes.md`: cada decisão de modelagem ou arquitetura com a alternativa descartada e o motivo.
-- `DIARIO.md`: uma entrada por dia (o que fez, o que errou na simulação, dúvida aberta). Quem escreve é ele. **Fica fora do Git** (está no `.gitignore`): nunca sugira commitá-lo nem tirá-lo do `.gitignore`.
+- `DIARIO.md`: uma entrada por dia (o que fez, o que errou na simulação, dúvida aberta). Quem escreve é ele. É versionado e público: é a prova do processo de estudo.
+- `estudos.md`: plano diário (ED, bloco da semana) e checklist final. Versionado.
 - Commits no padrão `feat:`, `fix:`, `refactor:`, `docs:`, `test:`. Quem commita é ele.
 - Testes JUnit no padrão AAA (Arrange-Act-Assert), usando `@ParameterizedTest` com `@CsvSource` para casos de borda.
 
