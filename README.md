@@ -6,6 +6,23 @@ To-do list dos serviços de um escritório de contabilidade. Cada colaborador v�
 
 **Status:** em desenvolvimento (V1, dez/2026 a fev/2027). Progresso em [tasklist.md](tasklist.md).
 
+## Por que este projeto existe
+
+Um to-do list é um projeto comum, e isso foi de propósito. O domínio é simples de entender (eu vivo essa rotina no estágio), e assim o esforço vai para o que importa aqui: **fechar as minhas lacunas em programação**.
+
+Um diagnóstico em dezembro de 2026 mostrou onde eu estava fraco, e cada parte do FConts foi escolhida para treinar uma dessas lacunas:
+
+| Lacuna | Onde o projeto treina |
+|---|---|
+| JOIN e GROUP BY | "minhas tarefas" e o painel do departamento em SQL |
+| POO (sobrescrita, interface, composição) | classes do domínio e as regras de negócio |
+| Recursão e árvores | subtarefas em árvore, com progresso e conclusão recursivos |
+| Git no terminal (merge, conflito) | todo o desenvolvimento, com branches e conflitos resolvidos à mão |
+| Spring Boot, JPA e REST | a API |
+| Valor vs referência, estruturas de dados, Big-O | trilha paralela de estudo, ligada ao projeto |
+
+O estudo dura 10 semanas, 1 hora por dia. O plano está em [estudos.md](estudos.md), e o registro de cada dia (o que fiz, onde errei, o que ficou em dúvida) está em [DIARIO.md](DIARIO.md). A meta é conseguir defender cada linha do código numa entrevista.
+
 ## O que a V1 faz
 
 - Cadastros: departamentos, colaboradores, empresas clientes e tipos de serviço (recorrentes mensais ou avulsos).
@@ -44,6 +61,8 @@ Os números esperados (tarefas geradas, contagens do painel) estão em `docs/exe
 ```
 docs/          # decisoes.md e a planilha-especificação
 tasklist.md    # fases da V1 e progresso
+estudos.md     # plano diário de estudo e checklist final
+DIARIO.md      # registro de cada dia de estudo
 CLAUDE.md      # regras de uso de IA neste projeto
 ```
 
