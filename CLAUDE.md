@@ -132,7 +132,7 @@ Correção de termo: EFD-Reinf **não é tributo**, é obrigação acessória (d
 
 - `tasklist.md`: fases da V1. Legenda `[x]` pronto · `[~]` em andamento · `[ ]` pendente. Uma tarefa só vira `[x]` depois do commit e de o Bruno explicar com as palavras dele o que foi feito. Antes de considerar algo pronto, peça essa explicação.
 - `docs/decisoes.md`: cada decisão de modelagem ou arquitetura com a alternativa descartada e o motivo.
-- `DIARIO.md`: uma entrada por dia (o que fez, o que errou na simulação, dúvida aberta). Quem escreve é ele. É versionado e público: é a prova do processo de estudo.
+- `DIARIO.md`: uma entrada por dia (o que fez, o que errou na simulação, dúvida aberta). Quem escreve é a IA, a pedido do Bruno, registrando as falhas que percebe; o parágrafo de sábado ele dita com as palavras dele. É versionado e público: é a prova do processo de estudo.
 - `estudos.md`: plano diário (ED, bloco da semana) e checklist final. Versionado.
 - Commits no padrão `feat:`, `fix:`, `refactor:`, `docs:`, `test:`. Quem commita é ele.
 - Testes JUnit no padrão AAA (Arrange-Act-Assert), usando `@ParameterizedTest` com `@CsvSource` para casos de borda.

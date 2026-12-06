@@ -25,3 +25,13 @@ Na segunda, anote as 3 ideias centrais da teoria. No sábado, um parágrafo expl
 **Errei na simulação:** o git add quando tem marcador de conflito, envia para o repositorio esses marcadores, mesmo se for um arquivo .java por exemplo, que vai quebrar por ter caracteres como >>>head
 **Dúvida aberta:** ancestralidade de commits
 **Commit:** 
+
+## 2026-12-06 (S0, domingo)
+
+> A partir de hoje, quem escreve o diário é a IA tutora, a pedido do Bruno, para registrar as falhas que ela percebe.
+
+**ED (15 min):** nada previsto, a trilha começa em 07/12
+**Bloco (40 min):** conferência do ambiente (task 0.1): JDK 26 respondendo no terminal e serviço do PostgreSQL 19 rodando
+**Errei na simulação:** nenhuma simulação hoje. Ponto a corrigir da entrada de 05/12: dizer que o `git add` "envia para o repositório". Corrigido hoje, sem consultar: o `git add` leva a mudança para a área de staging; o commit grava no repositório local e o `git push` envia ao GitHub
+**Dúvida aberta:** ancestralidade de commits (vem de 05/12)
+**Commit:**
